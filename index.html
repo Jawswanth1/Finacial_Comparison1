@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Financial Comparison</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Financial Impact Comparison</h1>
+        <p>Informal Employment vs Formal Employment</p>
+      </header>
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Income Component / Deduction</th>
+              <th class="informal">Informal State (₹)</th>
+              <th class="formal">Formal State (₹)</th>
+              <th>Net Financial Impact Details</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>Gross Monthly Base Income</td>
+              <td class="positive">15,000</td>
+              <td class="positive">22,000</td>
+              <td>On paper, an apparent wage increase of +₹7,000.</td>
+            </tr>
+
+            <tr>
+              <td>Provident Fund (EPF)</td>
+              <td>0</td>
+              <td class="negative">−2,640</td>
+              <td>
+                Mandatory 12% statutory employee deduction on basic wages.
+              </td>
+            </tr>
+
+            <tr>
+              <td>State Insurance (ESIC)</td>
+              <td>0</td>
+              <td class="negative">−165</td>
+              <td>
+                Mandatory 0.75% employee contribution toward health insurance.
+              </td>
+            </tr>
+
+            <tr>
+              <td>Workplace Transit Costs</td>
+              <td class="negative">−600</td>
+              <td class="negative">−1,800</td>
+              <td>Formal employment generally requires daily commuting.</td>
+            </tr>
+
+            <tr>
+              <td>NFSA Ration Subsidy Loss</td>
+              <td class="positive">+2,100</td>
+              <td>0</td>
+              <td>
+                Higher income can make households ineligible for subsidized food
+                benefits.
+              </td>
+            </tr>
+
+            <tr>
+              <td>State Welfare / Cash Transfers</td>
+              <td class="positive">+1,000</td>
+              <td>0</td>
+              <td>
+                Formal employment may remove eligibility for state welfare
+                schemes.
+              </td>
+            </tr>
+
+            <tr>
+              <td>Out-of-Pocket Health Protection</td>
+              <td>0</td>
+              <td class="negative">−1,500</td>
+              <td>
+                Loss of free healthcare increases personal medical expenses.
+              </td>
+            </tr>
+          </tbody>
+
+          <tfoot>
+            <tr>
+              <td>Total Disposable Monthly Wallet</td>
+              <td class="wallet">₹17,500</td>
+              <td class="wallet">₹15,940</td>
+              <td>
+                <strong>Actual Net Growth:</strong>
+                <span class="negative"> −₹1,560</span>
+              </td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+    </div>
+  </body>
+</html>
